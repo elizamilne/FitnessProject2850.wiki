@@ -4,7 +4,7 @@ Date: 18.02.2026
 
 Location: Laidlaw Library 
 
-Members present: Bohan, Eliza, Ivan,omar 
+Members present: Bohan, Eliza, Ivan
 
 Objective for the meeting:  
 
