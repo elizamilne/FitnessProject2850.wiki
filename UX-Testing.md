@@ -1,86 +1,63 @@
 # Initial UX Testing
 
-## Purpose
+## Aim
 
-The purpose of this UX test was to gather early feedback on the initial wireframes and interface design for the fitness tracking application. The testing focused on usability, navigation, readability, and whether users could complete basic tasks easily.
+The aim of this testing was to get feedback on the first version of our fitness app design and see if users could use the layout easily.
 
 ---
 
-# Test Information
+# Test Details
 
 | Category | Details |
 |---|---|
 | Date | DD/MM/YYYY |
 | Version Tested | Wireframe V1 |
-| Number of Participants | 3 |
-| Test Type | Informal usability testing |
-| Conducted By | Team Name |
+| Number of Testers | 3 |
 
 ---
 
-# Test Participants
+# Tasks
 
-| Participant | Experience Level | Notes |
-|---|---|---|
-| User 1 | Beginner gym user | Uses fitness apps occasionally |
-| User 2 | Regular runner | Familiar with Strava/Nike Run Club |
-| User 3 | Casual user | Limited experience with fitness apps |
+Users were asked to try these tasks:
 
----
-
-# Tasks Given
-
-Participants were asked to complete the following tasks using the wireframes/prototype.
-
-| Task Number | Task |
+| Task | Description |
 |---|---|
 | 1 | Create an account |
-| 2 | Log a workout |
+| 2 | Add a workout |
 | 3 | View workout history |
-| 4 | Find personal statistics |
-| 5 | Add a training event |
+| 4 | Find statistics page |
 
 ---
 
-# Feedback Collected
+# Feedback
 
 ## Positive Feedback
-- Navigation was simple and easy to understand
-- Dashboard layout was clear
-- Workout logging process was straightforward
+- Layout was easy to follow
+- Workout page was simple to use
+- Navigation bar looked clean
 
 ---
 
-## Problems Identified
+## Problems Found
 
-| Issue | Feedback | Priority |
-|---|---|---|
-| Navigation bar unclear | Users struggled to find statistics page | High |
-| Small text size | Some sections difficult to read | Medium |
-| Too many buttons on dashboard | Interface felt cluttered | Medium |
-
----
-
-# Changes Planned
-
-| Problem | Planned Improvement |
+| Problem | Feedback |
 |---|---|
-| Statistics page hard to find | Add clearer navigation labels |
-| Small text | Increase font size and spacing |
-| Dashboard clutter | Reduce unnecessary buttons |
+| Statistics page hard to find | Some users could not find it quickly |
+| Text too small | Difficult to read in some places |
+| Too many buttons | Dashboard looked crowded |
 
 ---
 
-# Accessibility Considerations
+# Changes to Make
 
-The following accessibility points were identified during testing:
-- improve colour contrast
-- increase text size
-- ensure buttons are clearly labelled
-- simplify navigation for new users
+| Problem | Change |
+|---|---|
+| Statistics page difficult to find | Make navigation clearer |
+| Small text | Increase font size |
+| Dashboard crowded | Remove unnecessary buttons |
 
 ---
 
 # Conclusion
 
-The initial testing highlighted that users could complete most basic tasks successfully, but several improvements were needed to make navigation clearer and improve readability. These findings will be used to guide the next iteration of the interface design.
+The testing helped us identify areas that need improving before moving on to the next version of the design. Most users were able to complete the tasks, but the navigation and readability need to be improved.
