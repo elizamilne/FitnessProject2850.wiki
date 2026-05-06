@@ -1,6 +1,6 @@
 # **Initial UX Testing**
 
-## Aim
+# Aim
 
 The aim of this testing was to get feedback on the first version of our fitness app design and see if users could use the layout easily.
 
@@ -26,13 +26,13 @@ Users were asked to try these tasks:
 
 # Feedback
 
-## Positive Feedback
+# Positive Feedback
 - Layout was easy to follow
 - Workout page was simple to use
 - Navigation bar looked clean
 
 
-## Problems Found
+# Problems Found
 
 | Problem | Feedback |
 |---|---|
