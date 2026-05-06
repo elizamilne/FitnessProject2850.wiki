@@ -6,7 +6,6 @@
 ## Requirements
 - [[Requirements]]
 - [[Personas]]
-- [[Job Stories]]
 - [[User Stories]]
 
 ## Design
