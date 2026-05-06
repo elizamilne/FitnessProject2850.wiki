@@ -4,17 +4,13 @@
 
 The aim of this testing was to get feedback on the first version of our fitness app design and see if users could use the layout easily.
 
----
 
 # Test Details
 
 | Category | Details |
 |---|---|
-| Date | DD/MM/YYYY |
-| Version Tested | Wireframe V1 |
+| Date | 10/03/2026 |
 | Number of Testers | 3 |
-
----
 
 # Tasks
 
@@ -27,7 +23,6 @@ Users were asked to try these tasks:
 | 3 | View workout history |
 | 4 | Find statistics page |
 
----
 
 # Feedback
 
@@ -36,7 +31,6 @@ Users were asked to try these tasks:
 - Workout page was simple to use
 - Navigation bar looked clean
 
----
 
 ## Problems Found
 
@@ -46,7 +40,6 @@ Users were asked to try these tasks:
 | Text too small | Difficult to read in some places |
 | Too many buttons | Dashboard looked crowded |
 
----
 
 # Changes to Make
 
@@ -56,7 +49,6 @@ Users were asked to try these tasks:
 | Small text | Increase font size |
 | Dashboard crowded | Remove unnecessary buttons |
 
----
 
 # Conclusion
 
