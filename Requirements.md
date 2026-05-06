@@ -17,8 +17,6 @@ The system should support different types of exercise such as:
 - walking
 - gym workouts
 
----
-
 # Main Features
 
 ## User Accounts
@@ -26,8 +24,6 @@ Users should be able to:
 - create an account
 - log in and out securely
 - manage their profile information
-
----
 
 ## Workout Tracking
 Users should be able to:
@@ -43,8 +39,6 @@ Users should be able to:
 
 The system should support multiple exercise types.
 
----
-
 ## Progress Tracking
 The system should allow users to:
 - search previous workouts
@@ -57,7 +51,6 @@ The application should also display statistics and graphs, for example:
 - average pace
 - weekly activity totals
 
----
 
 # Competition Features
 
@@ -70,8 +63,6 @@ Examples could include:
 - 5K runs
 - 10K races
 - triathlons
-
----
 
 # Advanced Features
 
@@ -97,8 +88,6 @@ The system could allow uploads from:
 - FitBit devices
 - other fitness trackers
 
----
-
 # Non-Functional Requirements
 
 ## Usability
@@ -116,7 +105,6 @@ The system should handle errors properly and avoid crashes where possible.
 ## Performance
 Pages and searches should load quickly.
 
----
 
 # Future Improvements
 
