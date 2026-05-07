@@ -18,12 +18,9 @@ The following parts of the system were unit tested:
 - user registration
 - login validation
 - workout creation
-- statistics calculations
 - form validation
 
 ---
-
-# Example Unit Tests
 
 ## User Registration Tests
 
@@ -55,27 +52,6 @@ The following parts of the system were unit tested:
 | Invalid distance value | Validation prevents submission | Pass |
 | Negative duration entered | Validation prevents submission | Pass |
 
----
-
-## Statistics Tests
-
-| Test | Expected Result | Result |
-|---|---|---|
-| Total distance calculation | Correct value displayed | Pass |
-| Average pace calculation | Correct value displayed | Pass |
-| Empty statistics data | Default values displayed | Pass |
-
----
-
-# Validation Testing
-
-Validation testing was important to make sure users could not enter invalid data into the system.
-
-Examples of validation tested:
-- empty form fields
-- invalid email formats
-- negative numbers
-- incorrect password lengths
 
 ---
 
@@ -84,7 +60,6 @@ Examples of validation tested:
 | Problem | Fix Applied |
 |---|---|
 | Workout data not saving correctly | Updated validation checks |
-| Incorrect average pace calculation | Fixed calculation formula |
 | Login accepted empty fields | Added required field validation |
 
 ---
@@ -92,9 +67,8 @@ Examples of validation tested:
 # Testing Tools
 
 Tools used during testing:
-- JUnit
 - Manual testing
-- Browser testing tools
+
 
 ---
 
