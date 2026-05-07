@@ -2,8 +2,7 @@
 
 ## Overview
 
-Integration testing was carried out to make sure different parts of the application worked together correctly. While unit testing focused on individual functions, integration testing checked how the frontend, backend, and database interacted as a complete system.
-
+Integration testing was carried out to make sure different parts of the application worked together correctly. 
 ---
 
 # Areas Tested
