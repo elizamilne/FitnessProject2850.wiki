@@ -7,7 +7,6 @@ Integration testing was carried out to make sure different parts of the applicat
 
 # Areas Tested
 
-The following integrations were tested:
 - frontend and backend communication
 - backend and database connection
 - user authentication
