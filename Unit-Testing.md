@@ -2,7 +2,7 @@
 
 ## Overview
 
-Unit testing was used throughout development to test individual parts of the application separately. This helped make sure that functions and features worked correctly before being integrated into the full system.
+Unit testing was used throughout development to test individual parts of the application separately. 
 
 The main aim of unit testing was to:
 - reduce bugs
@@ -70,8 +70,4 @@ Tools used during testing:
 - Manual testing
 
 
----
 
-# Conclusion
-
-Unit testing helped identify problems early during development and improved the reliability of the application. Testing individual features separately made it easier to debug issues and ensure that validation and calculations worked correctly.
