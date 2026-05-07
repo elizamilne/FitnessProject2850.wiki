@@ -3,15 +3,6 @@
 ## Overview
 
 Accessibility testing was carried out to check that the fitness tracking application was usable for a wider range of users. The main focus was making sure the interface was clear, readable, and easy to navigate.
-
-The areas checked included:
-- text readability
-- colour contrast
-- button size
-- navigation
-- form labels
-- keyboard use
-
 ---
 
 # Accessibility Goals
@@ -67,15 +58,6 @@ The main goals were to make sure:
 | Required fields are clear | Users know which fields must be completed | Pass |
 | Error messages explain the issue | Users understand how to fix mistakes | Pass |
 
----
-
-## Keyboard Accessibility
-
-| Test | Expected Result | Result |
-|---|---|---|
-| User can tab through form fields | Fields can be reached using keyboard | Pass |
-| User can select buttons using keyboard | Buttons can be reached and activated | Pass |
-| Navigation works using keyboard | User can move through main links | Pass |
 
 ---
 
@@ -85,30 +67,13 @@ The main goals were to make sure:
 |---|---|
 | Some text was too small | Increased font size |
 | Some buttons were hard to notice | Made button styling clearer |
-| Form errors were not obvious enough | Improved error messages |
 | Dashboard felt crowded | Added more spacing between sections |
 
 ---
 
-# Improvements Made
-
-Based on accessibility testing, the following improvements were made:
-
-- increased spacing between sections
-- made buttons larger and clearer
-- improved form labels
-- made error messages easier to understand
-- checked colour contrast
-- made navigation labels clearer
-
----
 
 # Accessibility Considerations
 
-The design was kept simple so that users could find the main features without too many steps. The layout uses clear headings, consistent navigation, and separated sections to make the application easier to understand.
+We tried to keep the design simple so that users could find the main features without too many steps. The layout uses clear headings, consistent navigation, and separated sections .in order to make it more accessible to the user
 
 ---
-
-# Conclusion
-
-Accessibility testing helped identify small issues that could make the application harder to use. After making improvements to text size, spacing, buttons, and navigation, the system became clearer and easier to use.
