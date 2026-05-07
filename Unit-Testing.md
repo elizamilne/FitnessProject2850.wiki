@@ -57,10 +57,4 @@
 
 ---
 
-# Testing Tools
-
-Tools used during testing:
-- Manual testing
-
-
 
