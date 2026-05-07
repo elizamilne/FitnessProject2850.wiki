@@ -1,9 +1,4 @@
 
-## Overview
-
-This testing was carried out to get feedback on the current version of the fitness tracking application. The aim was to see how easily users could complete basic tasks and identify any problems with the interface.
-
----
 
 # Test Details
 
