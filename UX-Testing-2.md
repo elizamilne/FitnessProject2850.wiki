@@ -42,7 +42,7 @@
 
 # Negative Comments
 - Statistics page was slightly confusing
-- Some buttons were too small
+- The colour scheme was offputting
 
 ---
 
@@ -51,7 +51,7 @@
 | Problem | Improvement |
 |---|---|
 | Small buttons | Increased button size |
-| Statistics difficult to find | Improved navigation labels |
+| Offputting colour scheme | Changed to navy and white primarily |
 
 ---
 
