@@ -2,7 +2,7 @@
 
 ## Overview
 
-##Unit testing was used throughout development to test individual parts of the application separately. 
+**Unit testing was used throughout development to test individual parts of the application separately.** 
 
 ---
 
