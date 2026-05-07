@@ -8,7 +8,6 @@ Unit testing was used throughout development to test individual parts of the app
 
 # Areas Tested
 
-The following parts of the system were unit tested:
 - user registration
 - login validation
 - workout creation
