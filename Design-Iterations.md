@@ -18,16 +18,10 @@ This page shows the changes made to the design of the application based on feedb
 
 Our main design was primarily centered around running, with maps showing different routes, and groupchats for local running clubs. We also had the idea of personal coaches being able to communicate with each user. The coaches would be able to access the users data and adjust their training plan for them.
 
-### Initial Ideas
-Write a short explanation of what you were trying to achieve with this design.
-
 ---
 
 # Problems Identified
 
-Write about the problems found during testing or feedback.
-
-Examples:
 - People weren't as interested in running then they were weight-lifting and gym.
 - We felt that focusing on coaches meant we wouldn't be able to spend as much time on the primary user experience
 - The group had a better joint knowledge on gym work rather than running
@@ -50,12 +44,14 @@ Examples:
 
 
 ### Improvements
-- 
-- 
-- 
+- More range of sports available
+- Include statistics for users to analyse
+- Still included group chats for users to communicate with each other
+- A longer question page at register
 
 ### Reason for Changes
-Explain why the design was changed.
+
+These changes meant we could play to our strengths as a group. By increasing the sports available, it meant each group member could contribute their own knowledge on their sport of choice. The longer question page meant that we could gather more statistics and information about the user, to personalize and optimize their experience on the app. Again, to tailor the app uniquely to the user, we added stats that track how long they worked out that week.
 
 ---
 
