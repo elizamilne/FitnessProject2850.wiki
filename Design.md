@@ -3,8 +3,6 @@
 
 # Initial Design Ideas
 
-Describe the first ideas your team had for the application layout and features.
-
 For the initial design, we created a poll that we sent out to our peers to gauge what a typical market would want from a fitness app.
 <img width="687" height="351" alt="image" src="https://github.com/user-attachments/assets/f705d9e2-35e7-471b-b17c-91b678d71bf9" />
 <img width="722" height="423" alt="image" src="https://github.com/user-attachments/assets/531ef4c1-a228-412f-a95f-d013e44848dc" />
