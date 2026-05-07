@@ -7,13 +7,13 @@ Accessibility testing was carried out to check that the fitness tracking applica
 
 # Accessibility Goals
 
-The main goals were to make sure:
+The goals were to make sure:
 - text was easy to read
 - buttons were clear and large enough
 - users could understand where to go next
 - forms were labelled clearly
 - the layout was not too crowded
-- colours had enough contrast
+- colours had contrast
 
 ---
 
@@ -23,8 +23,8 @@ The main goals were to make sure:
 
 | Test | Expected Result | Result |
 |---|---|---|
-| Text is readable on all pages | Users can read content without difficulty | Pass |
-| Font size is suitable | Text is not too small | Pass |
+| Text is readable  | Users can read content without difficulty | Pass |
+| Font size is accessible | Text is not too small | Pass |
 | Important information is clear | Key details are easy to find | Pass |
 
 ---
