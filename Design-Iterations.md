@@ -65,11 +65,4 @@ While developing the website, we made sure to stay vigilant on making sure our w
 - larger buttons
 
 
-# Final Thoughts
 
-Write a short summary about how the design improved after feedback and testing.
-
-Example prompts:
-- What improved?
-- What still needs work?
-- What did you learn from testing?
