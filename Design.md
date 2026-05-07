@@ -1,10 +1,4 @@
 # Design
-
-## Overview
-
-Write a short introduction explaining the purpose of the design page and the overall goals of the application design.
-
-
 ---
 
 # Initial Design Ideas
@@ -36,7 +30,7 @@ We chose a black, grey and navy theme. We felt this gave a modern, clean and sle
 
 However when creating the main interface, we ended up going for more contrasting colours, with a lot of black and white. This was to improve accessibility for visually impaired users. 
 
----
+
 
 ## Navigation
 
@@ -44,9 +38,7 @@ We decided on a clear bar at the top, with buttons to navigate to different part
 
 The navigation links are placed at the top of the page to make moving between sections quicker and more consistent. Spacing was added between sections to make the interface feel less crowded.
 
-## Layout
 
-Describe how information is organised on the page.
 
 ## Layout
 
