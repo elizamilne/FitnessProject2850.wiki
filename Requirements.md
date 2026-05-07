@@ -2,115 +2,131 @@
 
 ## Overview
 
-The aim of this project is to create a fitness tracking web application that allows users to plan and record exercise activities. The system is intended for a range of users, from people who simply want to stay active to users training for events such as races or triathlons.
+The aim of this project is to create a fitness tracking web application where users can plan and record exercise activities. The system is designed for both casual users who want to stay active and users training for events like races or triathlons.
 
-The application should help users:
-- keep track of workouts
-- monitor progress over time
-- organise training plans
+The app should help users:
+- track workouts
+- monitor progress
+- organise training
 - record competition results
 
-The system should support different types of exercise such as:
+The system should support different activities such as:
 - running
 - cycling
 - swimming
 - walking
 - gym workouts
 
+---
+
 # Main Features
 
 ## User Accounts
+
 Users should be able to:
 - create an account
-- log in and out securely
-- manage their profile information
+- log in and out
+- manage profile information
+
+---
 
 ## Workout Tracking
+
 Users should be able to:
 - create exercise plans
-- log completed workouts
-- edit or delete workout entries
-- add details such as:
-  - duration
+- log workouts
+- edit or delete workouts
+- add workout details such as:
   - distance
+  - duration
   - calories burned
   - notes
-  - date of activity
+  - activity date
 
-The system should support multiple exercise types.
+---
 
 ## Progress Tracking
-The system should allow users to:
+
+Users should be able to:
+- view workout history
 - search previous workouts
-- view exercise history
-- track improvements over time
+- track progress over time
 
-The application should also display statistics and graphs, for example:
-- total distance completed
-- number of workouts
+The app should also show:
+- workout statistics
+- graphs
+- total distance
 - average pace
-- weekly activity totals
 
+---
 
 # Competition Features
 
 Users training for events should be able to:
-- record upcoming competitions
-- save race results
-- track personal best times
+- add upcoming competitions
+- record results
+- track personal bests
 
-Examples could include:
-- 5K runs
+Examples:
+- 5K races
 - 10K races
 - triathlons
 
+---
+
 # Advanced Features
 
-Some additional features that could be added later include:
+Some extra features that could be added later include:
 
 ## Social Features
-- virtual training groups
-- fitness challenges
+- fitness groups
+- challenges
 - leaderboards
 
-## Trainer Support
-Personal trainers could monitor client progress and provide feedback.
+## Trainer Features
+Personal trainers could monitor user progress and give feedback.
 
 ## Route Tracking
 Users may be able to:
-- save running or cycling routes
-- view routes on a map
-- share routes with other users
+- save routes
+- view routes on maps
+- share routes with others
 
 ## Fitness Device Support
-The system could allow uploads from:
+The app could support:
 - smart watches
 - FitBit devices
-- other fitness trackers
+- fitness trackers
+
+---
 
 # Non-Functional Requirements
 
 ## Usability
-The system should be simple to use and easy to navigate.
+The app should be easy to use and navigate.
 
 ## Accessibility
-The interface should use readable text, clear navigation, and accessible colour choices.
+The design should use:
+- readable text
+- clear navigation
+- good colour contrast
 
 ## Security
-User data and passwords should be stored securely.
+User accounts and data should be stored securely.
 
 ## Reliability
-The system should handle errors properly and avoid crashes where possible.
+The system should handle errors properly and avoid crashes.
 
 ## Performance
-Pages and searches should load quickly.
+Pages should load quickly and searches should work efficiently.
 
+---
 
 # Future Improvements
 
-Possible future improvements could include:
+Possible future improvements:
 - mobile support
 - nutrition tracking
-- AI-generated training plans
+- AI training plans
 - achievement badges
-- live GPS tracking
+- GPS tracking
