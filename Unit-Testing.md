@@ -22,7 +22,7 @@ Unit testing was used throughout development to test individual parts of the app
 | Valid account details entered | Account created successfully | Pass |
 | Empty username field | Error message displayed | Pass |
 | Invalid email entered | Error message displayed | Pass |
-| Password too short | Validation prevents submission | Pass |
+| Password too short | Validation stops user | Pass |
 
 ---
 
@@ -42,8 +42,8 @@ Unit testing was used throughout development to test individual parts of the app
 |---|---|---|
 | Valid workout added | Workout saved successfully | Pass |
 | Empty workout fields | Error message displayed | Pass |
-| Invalid distance value | Validation prevents submission | Pass |
-| Negative duration entered | Validation prevents submission | Pass |
+| Invalid distance value | Validation stops use | Pass |
+| Negative duration entered | Validation stops use | Pass |
 
 
 ---
