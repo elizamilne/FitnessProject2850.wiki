@@ -22,7 +22,6 @@
 - [[Database Diagram]]
 
 ## Testing
-- [[Testing]]
 - [[Unit Testing]]
 - [[Integration Testing]]
 - [[Accessibility Testing]]
