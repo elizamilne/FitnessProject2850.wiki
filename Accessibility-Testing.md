@@ -70,9 +70,3 @@ Accessibility testing was carried out to check that the fitness tracking applica
 
 ---
 
-
-# Accessibility Considerations
-
-We tried to keep the design simple so that users could find the main features without too many steps. The layout uses clear headings, consistent navigation, and separated sections .in order to make it more accessible to the user
-
----
