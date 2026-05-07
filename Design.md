@@ -65,11 +65,6 @@ The dashboard is organised into sections using cards to separate different types
 The final design was much clearer and easier to navigate compared to the first version. The updated layout made it easier for users to find important features such as workout tracking and statistics. Increasing the spacing between sections also helped reduce clutter and improved readability.
 
 In the future we could include: 
-Activity search
-Better graphs and visualisations
-Personal best tracking
-Route maps
-Coach support
-Wearable device integration
+activity search, better graphs and visualisations, personal best tracking, route maps, coach support, wearable device integration
 
 
