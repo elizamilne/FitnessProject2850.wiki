@@ -7,7 +7,6 @@ Accessibility testing was carried out to check that the fitness tracking applica
 
 # Accessibility Goals
 
-The goals were to make sure:
 - text was easy to read
 - buttons were clear and large enough
 - users could understand where to go next
