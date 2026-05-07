@@ -4,12 +4,6 @@
 
 Unit testing was used throughout development to test individual parts of the application separately. 
 
-The main aim of unit testing was to:
-- reduce bugs
-- check validation worked correctly
-- make development more reliable
-- identify problems early
-
 ---
 
 # Areas Tested
