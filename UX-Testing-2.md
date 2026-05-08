@@ -65,4 +65,4 @@ During testing we identified a few accessibility improvements:
 
 # Conclusion
 
-Most users were able to complete the tasks easily. The testing also showed that there were a few areas that could be improved, mainly the navigation and making some parts easier to read.
+Most users were able to complete the tasks easily. The testing showed that there were some design issues, like colour schemes.
