@@ -8,6 +8,6 @@
 ![body-builder-4](https://github.com/user-attachments/assets/3640bcec-d8ed-4597-b87c-42017d4f6639)
 ![body-builder-5](https://github.com/user-attachments/assets/c6e6de70-e58e-4048-8923-b0dfa2374d48)
 
-![Slide9](https://github.com/user-attachments/assets/817ebcfe-5bab-4af8-8f0c-b9ec90a9454a)
+
 ![Slide10](https://github.com/user-attachments/assets/2d27e564-7002-4cd5-a142-8bfed19155df)
 ![Slide11](https://github.com/user-attachments/assets/3a829da9-357f-4e4e-b290-f396ddeea05b)
